@@ -1,0 +1,54 @@
+<!DOCTYPE html> 
+<html> 
+<head>
+    <title>Alaska</title> 
+    <style>
+        body {font-family: Arial; background: #d4f0f9; text-align: center; margin-left: 220px; }
+        h1 {color: #253f5a; }
+        h2 {color:rgb(20, 157, 169)}
+    </style>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+
+<body>
+
+<h1>Alaska</h1>
+<h2>Living and teaching in Shungnak</h2>
+<h2>Tabea's visit and artsclass</h2>
+    
+
+
+<div class="menu-btn" onclick="toggleSidebar()">☰</div>
+    
+<nav class="sidebar" id="sidebar">
+    <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="Southeast Asia 2025.html">Southeast Asia 2025</a></li>
+        <li><a href="Alaska.html">Alaska</a></li>
+        <li><a href="Upcoming Events.html">Upcoming journeys</a></li>
+        <li><a href="Travel goals.html">Travel Goals</a></li>
+        <li><a href="manga story.html">Manga story</a></li>
+    </ul>
+
+</nav>
+
+<script src="script.js"></script>
+
+<!--JavaScript-->
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.querySelector('.menu-btn');
+  const sidebar = document.getElementById('sidebar');
+
+  btn.addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+  });
+});
+</script>
+</body>
+
+Für jedes einzelne Land eine eigene Karte machen mit Orten, an denen wir zusammen waren
